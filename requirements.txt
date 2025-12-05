@@ -1,0 +1,8 @@
+numpy
+pandas
+opencv-python
+scikit-learn
+scikit-image
+tqdm
+gradio
+joblib

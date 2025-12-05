@@ -1,0 +1,5 @@
+__pycache__/ 
+DIP/ 
+chest_xray/ 
+*.py[cod] 
+*.pkl
